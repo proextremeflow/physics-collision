@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'">
+<title>Hauratrons Physics Collision VR</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#0b1219;font-family:system-ui,sans-serif}
+  #hud,#log,#help{position:fixed;color:#e8f0f4;white-space:pre;text-shadow:0 1px 2px #000;pointer-events:none}
+  #hud{left:14px;top:12px;font:600 14px/1.45 ui-monospace,monospace;background:#0b1219b0;padding:8px 12px;border-radius:6px}
+  #log{left:50%;transform:translateX(-50%);bottom:64px;font:600 15px/1.5 system-ui;text-align:center}
+  #help{right:14px;top:12px;font:13px/1.5 system-ui;background:#0b1219b0;padding:8px 12px;border-radius:6px}
+  #title{position:fixed;left:14px;bottom:12px;color:#9ff0d8;font:700 13px system-ui;letter-spacing:.08em;opacity:.8;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="hud"></div><div id="log"></div>
+<div id="help">Kliknij, aby sterować myszą
+WASD ruch · Shift bieg · mysz rozglądanie
+LPM uderzenie · PPM chwyć / puść = rzut
+F puść z kotwicą czasu · G zwolnij kotwice
+E / Q zegar szybciej / wolniej · T czas wraca
+P powtórka · V widok oczy / plecy · R od nowa · H pomoc
+VR: grip chwyt/rzut, lewa gałka ruch, prawa obrót i zegar,
+A czas wraca, B zegar ×100, X od nowa, Y powtórka</div>
+<div id="title">HAURATRONS · PHYSICS COLLISION VR · v0.1</div>
+<script>/*APP*/</script>
+</body>
+</html>
